@@ -1,0 +1,26 @@
+{
+  "name": "control-de-versiones",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samuel-Osorio-Dev/Control-de-versiones.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Samuel-Osorio-Dev/Control-de-versiones/issues"
+  },
+  "homepage": "https://github.com/Samuel-Osorio-Dev/Control-de-versiones#readme",
+  "devDependencies": {
+    "prettier": "^3.8.1"
+  }
+}
